@@ -1,0 +1,160 @@
+/* Contact.css */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 10%;
+  min-height: 100vh;
+  background: linear-gradient(175deg, #000000a5 0%, #142560 40%, #403a53 100%);
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  gap: 50px;
+}
+
+/* LEFT FORM */
+.contact-left {
+    margin-top: 50px;
+    height: 450px;
+   
+  flex: 1;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.contact-left.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact-left h2 {
+  font-size: 2.5rem;
+  color: #ff4c4c;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 495px;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.send-btn,
+.whatsapp-btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.send-btn {
+  background: #ff4c4c;
+}
+
+.send-btn:hover {
+  transform: scale(1.05);
+  background: #e03b3b;
+}
+
+.whatsapp-btn {
+  background: #25d366;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.05);
+  background: #1ebc57;
+}
+
+/* RIGHT CONTACT INFO */
+.contact-right {
+    margin-top: 50px;
+  flex: 1;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  height: 450px;
+}
+
+.contact-right.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact-right h2 {
+  font-size: 2rem;
+  color: #ff4c4c;
+  margin-bottom: 20px;
+}
+
+.contact-right h3 {
+  margin-top: 25px;
+  color: #ff4c4c;
+}
+
+.contact-right p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.05);
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background: #ff4c4c;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+    padding: 30px 5%;
+  }
+
+  .contact-left,
+  .contact-right {
+    transform: translateY(50px);
+  }
+}

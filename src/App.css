@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(
+    170deg,
+    #050505 0%,
+    #101a3a 35%,
+    #2b1b46 70%,
+    #3a2d5a 100%
+  );
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}

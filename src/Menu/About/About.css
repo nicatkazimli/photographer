@@ -1,0 +1,137 @@
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: linear-gradient(175deg, #000000a5 0%, #141b44 40%, #312d47 100%);
+  color: #fff;
+  min-height: 100vh;
+  padding: 80px 5%;
+  gap: 40px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+
+.about-container.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-column {
+    margin-top: 30px;
+    height: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.about-column:hover {
+  transform: translateY(-5px);
+}
+
+.about-column h2 {
+  font-size: 1.5rem;
+  color: #ff6961;
+  text-align: center;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px rgba(255, 105, 97, 0.4);
+}
+
+.experience-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  padding: 15px 20px;
+  transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.experience-card h3 {
+  color: #ffd84d;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.progress-item {
+  margin-bottom: 18px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #ff4c4c, #ff914d, #ffd84d);
+  animation: fillProgress 2s forwards;
+  border-radius: 10px;
+}
+
+@keyframes fillProgress {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.07);
+  text-align: center;
+  padding: 20px 0;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
+}
+
+.stat-card h3 {
+  font-size: 1.7rem;
+  color: #ffd84d;
+  margin-bottom: 6px;
+}
+
+.stat-card p {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 1024px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 60px 8%;
+  }
+}

@@ -1,0 +1,109 @@
+.gallery-container {
+  padding: 50px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background: linear-gradient(175deg, #000000a5 0%, #142560 40%, #403a53 100%);
+  min-height: 100vh;
+  
+}
+
+
+.gallery-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #ff4c4c;
+  margin-bottom: 30px;
+}
+
+.gallery-categories {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.category-btn {
+  background: rgba(255,255,255,0.05);
+  border: none;
+  color: #fff;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover,
+.category-btn.active {
+  background: #ff4c4c;
+  color: #fff;
+  transform: scale(1.05);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 sütun */
+  gap: 15px; /* boxlar arasındakı boşluq */
+  margin-top: 30px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: default; /* klik effekti olmur */
+  height: 220px; /* hündürlüyü bir az artırıb boxu düzdürə bilərik */
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.gallery-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #ff4c4c;
+}
+
+.overlay p {
+  margin: 5px 0 0 0;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-auto-rows: 150px;
+  }
+}
